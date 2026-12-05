@@ -4,11 +4,11 @@ A 3rd-person kinematic platformer with scripted enemy AI (Assignment 2) and a bo
 
 Daniel Thai · Toronto Film School · Unity 6000.3.2f1
 
-## Play it
+## How to play / open or use
 
 1. Download [**Executable/WardensArena-Windows.zip**](https://github.com/ItsDanl/VGP225/raw/main/Executable/WardensArena-Windows.zip).
-2. Unzip it and run `WardensArena/WardensArena.exe` (keep the other files next to it).
-3. Pick **Platformer Level** (Assignment 2) or **Boss Arena** (Assignment 3).
+2. Unzip and run `WardensArena/WardensArena.exe`
+3. Pick **Platformer Level** or **Boss Arena**
 
 | Key | Action |
 | --- | --- |
@@ -23,9 +23,9 @@ Daniel Thai · Toronto Film School · Unity 6000.3.2f1
 | Enemy | Colour | Behaviour |
 | --- | --- | --- |
 | Basic | Blue → red → yellow | Idle (Wander) → Attack (Seek + Arrive) when you're close → Cooldown (Flee) after hitting you. Stomp it to kill it. |
-| Patroller | Purple | Loops waypoints with Seek + Arrive, reverses when it bumps another enemy, knocks you back. Can't be killed. |
-| Hopper (bonus) | Orange | Winds up, then leaps where you'll be (Pursue + projectile time of flight). Stomp it while it recovers. |
-| The Warden (boss) | Red | Hunts, lobs bombs, charges. Make it charge into a wall to stun it, then stomp it. 3 hits to win. |
+| Patroller | Purple |  Wwaypoints with Seek + Arrive, reverses when it bumps another enemy, knocks you back. Can't be killed. |
+| Hopper (bonus) | Orange | Leaps with prediction, wind up before leap (Pursue + projectile time of flight). Stomp while it recovers. |
+| The Warden (boss) | Red | Hunts, lobs bombs, charges. Make it charge into a wall to stun it, then stomp it. |
 
 ## Course concepts in the code
 
@@ -40,6 +40,6 @@ Daniel Thai · Toronto Film School · Unity 6000.3.2f1
 
 No NavMesh is used; all movement is scripted with `CharacterController`.
 
-## Open the project
+## Open project
 
 Clone the repo, add the folder in Unity Hub with **6000.3.2f1**, and open `Assets/Scenes/MainMenu`.
