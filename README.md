@@ -6,7 +6,7 @@ Daniel Thai · Toronto Film School · Unity 6000.3.2f1
 
 ## Play it
 
-1. Download **WardensArena-Windows.zip** from [Releases](https://github.com/ItsDanl/VGP225/releases/latest).
+1. Download [**Executable/WardensArena-Windows.zip**](https://github.com/ItsDanl/VGP225/raw/main/Executable/WardensArena-Windows.zip).
 2. Unzip it and run `WardensArena/WardensArena.exe` (keep the other files next to it).
 3. Pick **Platformer Level** (Assignment 2) or **Boss Arena** (Assignment 3).
 
